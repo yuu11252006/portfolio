@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WORKS | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .container img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .container img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body id="Works">
+<div id="wrap">
+  <header>
+    <h1><a href="index.html">Portfolio</a></h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="Profile.html">PROFILE</a></li>
+        <li><a href="Works.html">WORKS</a></li>
+        <li><a href="Favorite.html">FAVORITE</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="center">Works</h2>
+    <p class="center">わたしの作品です</p>
+    <div class="container">
+      <img src="images/trump250716.png" alt="トランプ">
+      <img src="images/251022.gif" alt="お天気">
+      <img src="images/26@1meisi.png" alt="名刺１">
+      <img src="images/26@1meisi2.png" alt="名刺２">
+
+      
+
+    </div>
+  </main>
+
+  <footer>
+    <p>© Murayama Yuu</p>
+  </footer>
+</div>
+</body>
+</html>
